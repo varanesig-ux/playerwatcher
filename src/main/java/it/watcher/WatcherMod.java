@@ -48,7 +48,7 @@ public class WatcherMod implements ClientModInitializer {
 		} catch (Exception ignored) {}
 
 		openKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.playerwatcher.open", InputConstants.Type.KEYSYM, InputConstants.KEY_J, CATEGORY));
+        "key.playerwatcher.open", InputConstants.KEY_J, CATEGORY));
 
 		ClientTickEvents.END_CLIENT_TICK.register(WatcherMod::tick);
 		HudElementRegistry.attachElementBefore(VanillaHudElements.CHAT,
