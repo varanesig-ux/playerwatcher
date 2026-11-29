@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "playerwatcher",
+  "version": "${version}",
+  "name": "Player Watcher",
+  "description": "Ti avvisa quando un giocatore specifico entra nel server.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["it.watcher.WatcherMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
